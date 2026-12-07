@@ -1,9 +1,10 @@
+import 'dart:convert';
 import 'dart:io';
 
 String lerTexto(String mensagem) {
   while (true) {
     stdout.write(mensagem);
-    final entrada = stdin.readLineSync();
+    final entrada = stdin.readLineSync(encoding: utf8);
 
     if (entrada == null) {
       print('\nEntrada encerrada.');
@@ -31,6 +32,18 @@ double lerValor(String mensagem) {
       print('O valor deve ser um número positivo.');
     } on FormatException {
       print('Valor inválido! Digite apenas números.');
+    }
+  }
+}
+
+int lerInteiro(String mensagem) {
+  while (true) {
+    final texto = lerTexto(mensagem);
+
+    try {
+      return int.parse(texto);
+    } on FormatException {
+      print('Valor inválido! Digite apenas números inteiros.');
     }
   }
 }
