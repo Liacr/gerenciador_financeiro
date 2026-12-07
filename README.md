@@ -4,9 +4,7 @@ Gerenciador financeiro que roda no terminal, feito em Dart. Permite registrar re
 
 ## Integrante
 
-Lianna Cavalcante
-
-**Trilha:** Desenvolvimento Mobile
+Lianna Cavalcante | Desenvolvimento Mobile
 
 ## Sobre o projeto
 
